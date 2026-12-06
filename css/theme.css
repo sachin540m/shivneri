@@ -1,0 +1,27 @@
+.theme {
+    --Primary-color: #5C3310;
+    --Primary-gradient: linear-gradient(45deg, #3B1E08, #5C3310, #A67C52);
+    --Secondary-color: #A67C52;
+    --button-color: #5C3310;
+    --button-hover-color: #3B1E08;
+    --button-text-color: #fff;
+    --button-text-hover-color: #fff;
+}
+.Godrej-Green {--Primary-color:#395E45; --Secondary-color:#349152; --button-color:#395E45; --button-hover-color:#264330; --button-text-color:#fff; --button-text-hover-color:#fff; --font-family:"Outfit";}
+.Godrej-blue {--Primary-color:#29759f; --Secondary-color:#b11b5c; --button-color:#29759f; --button-hover-color:#125072; --button-text-color:#fff; --button-text-hover-color:#fff; --font-family:"Outfit";}
+.lodha-yellow {--Primary-color:#a68d2b; --Secondary-color:#5e4e0f; --button-color:#a68d2b; --button-hover-color:#786517; --button-text-color:#fff; --button-text-hover-color:#fff; --font-family:"Outfit";}
+.lnt-blue {--Primary-color:#0c3f68; --Secondary-color:#c59b27; --button-color:#0c3f68; --button-hover-color:#072844; --button-text-color:#fff; --button-text-hover-color:#fff; --font-family:"Outfit";}
+.tvs-green {--Primary-color:#568232; --Secondary-color:#173c7c; --button-color:#568232; --button-hover-color:#3c5c50; --button-text-color:#fff; --button-text-hover-color:#fff; --font-family:"Outfit";}
+.Arihant-Orange {--Primary-color:#d7722a; --Secondary-color:#5c4994; --button-color:#d7722a; --button-hover-color:#b35d20; --button-text-color:#fff; --button-text-hover-color:#fff; --font-family:"Outfit";}
+.Blue-theme {--Primary-color:#29a9d7; --Secondary-color:#0d6b8d; --button-color:#29a9d7; --button-hover-color:#0d6b8d; --button-text-color:#fff; --button-text-hover-color:#fff; --font-family:"Outfit";}
+.Green-theme {--Primary-color:#04793d; --Secondary-color:#21b96b; --button-color:#04793d; --button-hover-color:#094e2b; --button-text-color:#fff; --button-text-hover-color:#fff; --font-family:"Outfit";}
+.Purple-theme {--Primary-color:rgb(166 85 142); --Secondary-color:rgb(120 35 135); --button-color:rgb(166 85 142); --button-hover-color:rgb(118 30 93); --button-text-color:#fff; --button-text-hover-color:#fff; --font-family:"Outfit";}
+.Orange-theme {--Primary-color:#e35e3b; --Secondary-color:#fcb81a; --button-color:#e35e3b; --button-hover-color:#fcb81a; --button-text-color:#fff; --button-text-hover-color:#fff; --font-family:"Outfit";}
+
+/* Nav Color Settings */
+.theme {
+    --Nav-background-color: #ffffff;
+    --Nav-active-color: #5C3310;
+    --Nav-divider-color: #eaeaea;
+    --Nav-underline-color: #A67C52;
+}
