@@ -14,7 +14,7 @@
     <link rel="canonical" href="https://directlybydevelopers.com/shivneri-nerul/">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Directly By Developers">
-    <meta name="theme-color" content="#5C3310">
+    <meta name="theme-color" content="#2B5B7A">
     <meta name="geo.region" content="IN-MH">
     <meta name="geo.placename" content="Nerul, Navi Mumbai">
     <meta name="geo.position" content="19.0330;73.0297">
@@ -240,7 +240,8 @@
     <style>
         .section-title {
             color: var(--Primary-color) !important;
-            font-weight: 800 !important;
+            font-weight: 700 !important;
+            letter-spacing: 0.4px;
             text-transform: uppercase;
         }
 
@@ -380,12 +381,15 @@
         @media(max-width:768px) {
             #banner-carousel .carousel-inner,
             #banner-carousel .carousel-item {
-                height: 340px;
-                min-height: 340px;
-                max-height: 340px;
+                height: auto;
+                min-height: 0;
+                max-height: none;
             }
 
             #banner-carousel .carousel-item img {
+                height: auto;
+                aspect-ratio: auto;
+                object-fit: cover;
                 object-position: center;
             }
         }
@@ -648,33 +652,15 @@
                 <!-- Top Section / Banner -->
                 <section id="home">
                     <div class="container-fluid p-0">
-                        <div id="banner-carousel" class="carousel slide d-block" data-bs-ride="carousel"
-                            data-bs-interval="2200">
+                        <div id="banner-carousel" class="carousel slide d-block">
                             <div class="carousel-inner">
                                 <div class="carousel-item active">
                                     <picture>
                                         <source media="(max-width: 768px)" srcset="images/banner/banner1_mob.webp">
                                         <img class="d-block w-100" src="images/banner/deskban1.webp"
-                                            alt="Shivneri by The Domus Group - Sector 3, Nerul Elevation" width="1920" height="1152" fetchpriority="high">
+                                            alt="Shivneri by The Domus Group - Sector 3, Nerul Elevation" width="1024" height="576" fetchpriority="high">
                                     </picture>
                                 </div>
-                                <div class="carousel-item">
-                                    <picture>
-                                        <source media="(max-width: 768px)" srcset="images/banner/banner2_mob.webp">
-                                        <img class="d-block w-100" src="images/banner/deskban2.webp"
-                                            alt="Shivneri Nerul - G+23 Storey Luxury Residential Tower" width="1920" height="1152" loading="lazy" decoding="async">
-                                    </picture>
-                                </div>
-                            </div>
-                            <div class="slide-btn">
-                                <button class="carousel-control-prev" type="button" data-bs-target="#banner-carousel" data-bs-slide="prev" aria-label="Previous Slide">
-                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                                    <span class="visually-hidden">Previous</span>
-                                </button>
-                                <button class="carousel-control-next" type="button" data-bs-target="#banner-carousel" data-bs-slide="next" aria-label="Next Slide">
-                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                                    <span class="visually-hidden">Next</span>
-                                </button>
                             </div>
                         </div>
 
@@ -1737,7 +1723,7 @@
                 <div class="modal-body">
                     <a class="modal-logo text-center d-block mb-4" href="#" aria-label="Logo">
                         <img src="images/logo.png" alt="The Domus Group - Shivneri Nerul Logo" class="d-block mx-auto project-logo"
-                            width="140" height="52" style="width: 140px;">
+                            width="110" height="90" style="width: 110px; height: auto; object-fit: contain;">
                     </a>
 
                     <form id="main-popup" name="modal-form" method="post" action="sendlead.php">
@@ -1810,7 +1796,7 @@
                 <div class="modal-body">
                     <a class="modal-logo text-center d-block mb-4" href="#" aria-label="Logo">
                         <img src="images/logo.png" alt="The Domus Group - Shivneri Nerul Logo" class="d-block mx-auto project-logo"
-                            width="140" height="52" style="width: 140px;">
+                            width="110" height="90" style="width: 110px; height: auto; object-fit: contain;">
                     </a>
                     <form name="modal-form1" method="post" action="sendlead.php">
                         <input type="hidden" name="iso_code" value="in">

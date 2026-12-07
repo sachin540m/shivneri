@@ -1,9 +1,9 @@
 .theme {
-    --Primary-color: #5C3310;
-    --Primary-gradient: linear-gradient(45deg, #3B1E08, #5C3310, #A67C52);
-    --Secondary-color: #A67C52;
-    --button-color: #5C3310;
-    --button-hover-color: #3B1E08;
+    --Primary-color: #2B5B7A;
+    --Primary-gradient: linear-gradient(45deg, #1E445E, #2B5B7A, #4A82A8);
+    --Secondary-color: #B89058;
+    --button-color: #2B5B7A;
+    --button-hover-color: #1E445E;
     --button-text-color: #fff;
     --button-text-hover-color: #fff;
 }
@@ -21,7 +21,7 @@
 /* Nav Color Settings */
 .theme {
     --Nav-background-color: #ffffff;
-    --Nav-active-color: #5C3310;
+    --Nav-active-color: #2B5B7A;
     --Nav-divider-color: #eaeaea;
-    --Nav-underline-color: #A67C52;
+    --Nav-underline-color: #B89058;
 }
